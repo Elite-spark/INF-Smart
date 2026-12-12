@@ -423,16 +423,85 @@
 
                             <!-- Bottom Right: Equalizer & Ambient Autoplay Toggle -->
                             <div class="music-card spatial-card">
-                                <div class="spatial-info-row">
-                                    <div>
-                                        <h4 class="security-card-title" style="margin-bottom: 2px;">Auto Background Audio</h4>
-                                        <span class="lock-sub">Play soft ambiance on section enter</span>
-                                    </div>
-                                    <label class="switch-toggle">
-                                        <input type="checkbox" id="auto-ambient-toggle" checked class="spatial-checkbox">
-                                        <span class="slider-round"></span>
-                                    </label>
-                                </div>
+                        <div class="avatar-stage">
+            <div class="stage-orbit orbit-outer"></div>
+            <div class="stage-orbit orbit-inner"></div>
+            <div class="orbit-tick-ring"></div>
+            <div class="audio-ring" aria-hidden="true">
+              <span class="ring-bar b1"></span><span class="ring-bar b2"></span>
+              <span class="ring-bar b3"></span><span class="ring-bar b4"></span>
+              <span class="ring-bar b5"></span><span class="ring-bar b6"></span>
+              <span class="ring-bar b7"></span><span class="ring-bar b8"></span>
+              <span class="ring-bar b9"></span><span class="ring-bar b10"></span>
+              <span class="ring-bar b11"></span><span class="ring-bar b12"></span>
+              <span class="ring-bar b13"></span><span class="ring-bar b14"></span>
+              <span class="ring-bar b15"></span><span class="ring-bar b16"></span>
+              <span class="ring-bar b17"></span><span class="ring-bar b18"></span>
+              <span class="ring-bar b19"></span><span class="ring-bar b20"></span>
+              <span class="ring-bar b21"></span><span class="ring-bar b22"></span>
+              <span class="ring-bar b23"></span><span class="ring-bar b24"></span>
+              <span class="ring-bar b25"></span><span class="ring-bar b26"></span>
+              <span class="ring-bar b27"></span><span class="ring-bar b28"></span>
+              <span class="ring-bar b29"></span><span class="ring-bar b30"></span>
+              <span class="ring-bar b31"></span><span class="ring-bar b32"></span>
+              <span class="ring-bar b33"></span><span class="ring-bar b34"></span>
+              <span class="ring-bar b35"></span><span class="ring-bar b36"></span>
+              <span class="ring-bar b37"></span><span class="ring-bar b38"></span>
+              <span class="ring-bar b39"></span><span class="ring-bar b40"></span>
+              <span class="ring-bar b41"></span><span class="ring-bar b42"></span>
+              <span class="ring-bar b43"></span><span class="ring-bar b44"></span>
+              <span class="ring-bar b45"></span><span class="ring-bar b46"></span>
+              <span class="ring-bar b47"></span><span class="ring-bar b48"></span>
+            </div>
+
+            <div class="avatar-core">
+              <div class="core-halo"></div>
+              <svg class="infinity-art" viewBox="0 0 520 270" role="img" aria-label="Glowing three-dimensional infinity avatar">
+                <defs>
+                  <linearGradient id="goldStroke" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="var(--avatar-light)"/>
+                    <stop offset=".24" stop-color="var(--accent)"/>
+                    <stop offset=".48" stop-color="var(--avatar-light)"/>
+                    <stop offset=".72" stop-color="var(--avatar-dark)"/>
+                    <stop offset="1" stop-color="var(--accent)"/>
+                  </linearGradient>
+                  <linearGradient id="goldUnder" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="var(--avatar-light)" stop-opacity=".8"/>
+                    <stop offset="1" stop-color="var(--avatar-dark)" stop-opacity=".12"/>
+                  </linearGradient>
+                  <filter id="softGlow" x="-50%" y="-80%" width="200%" height="260%">
+                    <feGaussianBlur stdDeviation="8" result="blur"/>
+                    <feColorMatrix in="blur" type="matrix" values="1 0 0 0 .2  0 1 0 0 .13  0 0 1 0 .02  0 0 0 .9 0" result="tint"/>
+                    <feMerge><feMergeNode in="tint"/><feMergeNode in="SourceGraphic"/></feMerge>
+                  </filter>
+                  <filter id="tightGlow" x="-30%" y="-40%" width="160%" height="180%">
+                    <feGaussianBlur stdDeviation="2.2" result="b"/>
+                    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+                  </filter>
+                </defs>
+                <path d="M72 135 C112 30 207 35 260 135 C313 235 408 240 448 135 C408 30 313 35 260 135 C207 235 112 240 72 135Z"
+                      fill="none" stroke="var(--avatar-dark)" stroke-width="29" opacity=".25" transform="translate(0 12)"/>
+                <path d="M72 135 C112 30 207 35 260 135 C313 235 408 240 448 135 C408 30 313 35 260 135 C207 235 112 240 72 135Z"
+                      fill="none" stroke="url(#goldStroke)" stroke-width="17" stroke-linecap="round" filter="url(#softGlow)"/>
+                <path d="M72 135 C112 30 207 35 260 135 C313 235 408 240 448 135 C408 30 313 35 260 135 C207 235 112 240 72 135Z"
+                      fill="none" stroke="var(--avatar-light)" stroke-width="3.2" stroke-linecap="round" opacity=".9" filter="url(#tightGlow)"/>
+                <path d="M80 128 C122 44 205 49 252 135" fill="none" stroke="var(--avatar-light)" stroke-width="2.2" opacity=".78"/>
+                <path d="M268 135 C315 221 398 226 440 142" fill="none" stroke="var(--avatar-light)" stroke-width="2.2" opacity=".72"/>
+                <g fill="#f8dc8c" filter="url(#tightGlow)">
+                  <circle cx="82" cy="116" r="3.2"/><circle cx="112" cy="76" r="2.2"/>
+                  <circle cx="175" cy="53" r="2.5"/><circle cx="244" cy="111" r="2.2"/>
+                  <circle cx="278" cy="158" r="2.8"/><circle cx="350" cy="215" r="2.2"/>
+                  <circle cx="421" cy="185" r="2.7"/><circle cx="440" cy="145" r="2.4"/>
+                </g>
+              </svg>
+              <div class="core-caption">INFINITE SOUND</div>
+            </div>
+            <div class="particle p1"></div><div class="particle p2"></div>
+            <div class="particle p3"></div><div class="particle p4"></div>
+            <div class="particle p5"></div><div class="particle p6"></div>
+            <div class="particle p7"></div><div class="particle p8"></div>
+          </div>
+
                             </div>
                         </div>
                     </div>

@@ -347,8 +347,12 @@
                 <div class="music-dashboard-container">
                     <div class="music-top-bar">
                         <div class="ecosystem-info">
-                            <span class="badge-status music-badge">Acoustic Engine</span>
-                            <h3>Soundscapes & Music AI Hub</h3>
+                            <div class="global-actions">
+                               <span class="power-icon"><i data-lucide="headphones"></i></span>
+                               <span class="badge-status music-badge">Acoustic Engine</span>
+                            </div>
+                
+                            <h3>Soundscapes & Music AI Hub</h3>       
                         </div>
                         <div class="global-power-widget music-status-widget">
                             <span class="power-icon"><i data-lucide="music-2"></i></span>
@@ -357,6 +361,13 @@
                                 <span class="power-val music-live-text">High-Res Spatial</span>
                             </div>
                         </div>
+                        <a class="global-power-widget music-status-widget" href="https://elite-spark.github.io/YouTube_W_U/" aria-label="Open Music Page">
+                            <span class="power-icon"><i data-lucide="music"></i></span>
+                            <div class="power-data">
+                                <span class="power-label">Music Lounge</span>
+                                <span class="power-val music-live-text">INF-Music Lounge</span>
+                            </div>
+                        </a>
                     </div>
 
                     <div class="music-bento-grid">
@@ -379,12 +390,19 @@
 
     <!-- Continuous Ambient Waveform (Non-Music Reactive, smooth animation) -->
     <div class="audio-waveform-container playing" id="waveform-bars" style="margin-top: 10px;">
-        <div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div>
-        <div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div>
-        <div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div>
-        <div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div>
-        <div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div>
-        <div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div>
+        <div class="sound-state">
+            <span class="sound-state-icon"><i data-lucide="audio-lines"></i></span>
+            <div><strong>Sound response</strong><small>Waiting for your rhythm</small></div>
+            <div class="mini-wave" aria-hidden="true">
+               <div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div>
+               <div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div>
+               <div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div>
+               <div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div>
+               <div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div>
+               <div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div>
+            </div>
+            <span class="power-icon"><i data-lucide="headphones"></i></span>
+        </div>
     </div>
 
     <!-- Hidden YouTube Container for API Safety -->
